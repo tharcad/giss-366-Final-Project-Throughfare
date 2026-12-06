@@ -3,21 +3,15 @@ const map = L.map("map", { scrollWheelZoom: true });
 // OpenStreetMap tiles are used for this learning draft. Keep the visible attribution.
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+  attribution: "&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>"
 }).addTo(map);
 
 const status = document.getElementById("load-status");
 
 function escapeHtml(value) {
-  const htmlEntities = {
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  };
-
-  return String(value ?? "").replace(/[&<>"']/g, (character) => htmlEntities[character]);
+  return String(value ?? "").replace(/[&<>"']/g, (character) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", """: "&quot;", "'": "&#39;"
+  })[character]);
 }
 
 function pretty(value) {
