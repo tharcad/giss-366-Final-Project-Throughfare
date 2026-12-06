@@ -47,7 +47,7 @@ function popupFor(properties) {
 
 async function showListings() {
   try {
-    const response = await fetch("./housing_listings.geojson");
+    const response = await fetch("/giss-366-Final-Project-Throughfare/housing_listings.geojson");
     if (!response.ok) throw new Error(`Could not load GeoJSON (${response.status}).`);
     const data = await response.json();
 
