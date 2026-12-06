@@ -1,41 +1,33 @@
-# Bisbee housing map starter
+# Bisbee Community Housing Finder
 
-This is a beginner project for displaying the synthetic housing points in VS Code using a local Live Server preview. The mapping library is Leaflet as one replaceable option. The starter loads GeoJSON, draws one point per feature, colors rental and sale points differently, fits the view to all points, and opens a popup when a point is clicked.
+**An interactive prototype exploring how a map could help people explore housing options in the Bisbee area.**
 
-## Files
+[View the interactive map](https://tharcad.github.io/giss-366-Final-Project-Throughfare/)
 
-```text
-index.html
-styles.css
-app.js
-data/housing_listings.geojson
-```
+## Project question
 
-## Open it in VS Code
+How might a local housing map help Bisbee-area residents explore rental and for-sale options?
 
-1. Extract this ZIP into your local project repository. Keep `index.html`, `styles.css`, `app.js`, and the `data` folder together at the project root.
-2. In VS Code, choose **File → Open Folder…** and open the folder that contains `index.html`.
-3. If you do not already have a local preview extension, open **Extensions**, search for a Live Server extension, and install one.
-4. In the Explorer, right-click `index.html` and choose **Open with Live Server**, or use the **Go Live** button if your extension provides it.
-5. A browser tab should open. The page fetches `data/housing_listings.geojson`, draws the points, and zooms to their combined extent. Click any point to open its popup.
-6. Edit the GeoJSON or the code, save the file, and the preview should refresh.
+## Who this project is for
 
-Do not double-click `index.html` to open it as a `file://` page. The browser may block the GeoJSON fetch; use Live Server so the files are served over a local web address. The map tiles and Leaflet files load from the internet, so the browser needs an internet connection.
+This prototype is intended for local renters, prospective buyers, property owners, and community members interested in how housing options could be presented in one place.
 
-## If the points do not appear
+## Explore the map
 
-- Confirm the exact path is `data/housing_listings.geojson` (lowercase spelling).
-- Confirm `app.js` is beside `index.html` and `styles.css`.
-- Refresh the browser tab after saving.
-- Open the browser developer tools and check **Console** or **Network** for a missing-file or internet error.
+Use the legend to distinguish rental markers from for-sale markers. Select a marker to view sample details such as property type, price, bedrooms, bathrooms, features, and financing information.
 
-## Data notice
+## About the data
 
-All 24 records, prices, statuses, features, financing options, and coordinates are fictional or approximate demonstration data. They are not real listings, addresses, or verified parcel locations. The points are meant to show the general Bisbee area only and have not been checked against the exact city-limit polygon. Keep the warning visible while using this sample.
+The map currently contains 24 fictional demonstration records distributed around Bisbee-area communities, including Old Bisbee, Warren, Lowell, and South Bisbee. The listing details and coordinates are examples only: they do not represent real properties, addresses, prices, availability, or verified parcel locations. The points have not been checked against the exact Bisbee city boundary.
 
-## Credits and next steps
+The basemap uses OpenStreetMap. Its attribution is displayed on the map.
 
-The basemap attribution is included in the lower-right corner of the map. The starter uses the public OpenStreetMap tile service for a classroom preview; retain attribution and review its tile usage policy before any wider deployment. This first view is only a map and popup prototype. Add verified data sources, a GIS analysis step, and any project-specific interactions as the assignment requires.
+## Project status
 
-Leaflet quick start: https://leafletjs.com/examples-v1/quick-start/
-OpenStreetMap attribution and tile policy: https://www.openstreetmap.org/copyright and https://operations.osmfoundation.org/policies/tiles/
+This is a working prototype, not a source of current housing listings. Future work may include documenting additional data sources, adding a spatial analysis of the sample locations, and incorporating verified local housing data if it becomes available.
+
+## Credits
+
+- Basemap: [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+- Map library: [Leaflet](https://leafletjs.com/)
+- Listing data: Fictional demonstration dataset created for this project
