@@ -3,7 +3,7 @@ const map = L.map("map", { scrollWheelZoom: true });
 // OpenStreetMap tiles are used for this learning draft. Keep the visible attribution.
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
-  attribution: "&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>"
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
 }).addTo(map);
 
 const status = document.getElementById("load-status");
