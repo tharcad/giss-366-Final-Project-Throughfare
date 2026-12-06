@@ -1,0 +1,950 @@
+{
+  "type": "FeatureCollection",
+  "name": "Bisbee synthetic housing demo listings",
+  "metadata": {
+    "created_on": "2026-12-06",
+    "study_area": "Bisbee, Arizona (approximate demonstration areas)",
+    "record_count": 24,
+    "synthetic": true,
+    "coordinate_reference": "WGS 84 longitude, latitude; GeoJSON coordinate order is [longitude, latitude]",
+    "notice": "Every record, price, status, amenity, and map point is fictional or approximate. None represents an actual property or active housing listing."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.93070,
+          31.44715
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-001",
+        "display_name": "Sample Rent Listing 01",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 895,
+        "price_period": "month",
+        "price_display": "$895/month",
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "property_type": "historic_cottage",
+        "floor_area_sqft": 720,
+        "furnishing": "Furnished",
+        "pets_allowed": true,
+        "parking": "street parking",
+        "features": [
+          "covered porch",
+          "wood stove",
+          "walkable district"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-10",
+        "neighborhood_demo_group": "Old Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional historic cottage example in the Old Bisbee demonstration area. 1 bedroom(s), 1 bathroom(s); $895/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.92711,
+          31.44715
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-002",
+        "display_name": "Sample Rent Listing 02",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 1125,
+        "price_period": "month",
+        "price_display": "$1,125/month",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "adobe_casita",
+        "floor_area_sqft": 940,
+        "furnishing": "Unfurnished",
+        "pets_allowed": false,
+        "parking": "street parking",
+        "features": [
+          "courtyard",
+          "storage shed",
+          "mountain view"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-15",
+        "neighborhood_demo_group": "Old Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional adobe casita example in the Old Bisbee demonstration area. 2 bedroom(s), 1 bathroom(s); $1,125/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.92981,
+          31.44885
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-003",
+        "display_name": "Sample Rent Listing 03",
+        "listing_type": "rent",
+        "availability_status": "coming_soon",
+        "price_amount": 760,
+        "price_period": "month",
+        "price_display": "$760/month",
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "property_type": "studio_apartment",
+        "floor_area_sqft": 510,
+        "furnishing": "Furnished",
+        "pets_allowed": null,
+        "parking": "limited",
+        "features": [
+          "historic details",
+          "shared laundry",
+          "compact kitchen"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2027-01-05",
+        "neighborhood_demo_group": "Old Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional studio apartment example in the Old Bisbee demonstration area. 0 bedroom(s), 1 bathroom(s); $760/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.92661,
+          31.44965
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-004",
+        "display_name": "Sample Sale Listing 04",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 184000,
+        "price_period": "asking_price",
+        "price_display": "$184,000 asking price",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "historic_row_house",
+        "floor_area_sqft": 1080,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "street parking",
+        "features": [
+          "front porch",
+          "original woodwork",
+          "small patio"
+        ],
+        "financing_options": "conventional_mortgage_possible",
+        "available_date": "2026-12-20",
+        "neighborhood_demo_group": "Old Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional historic row house example in the Old Bisbee demonstration area. 2 bedroom(s), 1 bathroom(s); $184,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.92601,
+          31.44795
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-005",
+        "display_name": "Sample Sale Listing 05",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 239000,
+        "price_period": "asking_price",
+        "price_display": "$239,000 asking price",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "property_type": "hillside_cottage",
+        "floor_area_sqft": 1460,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "limited",
+        "features": [
+          "view deck",
+          "updated kitchen",
+          "storage room"
+        ],
+        "financing_options": "cash_or_mortgage",
+        "available_date": "2027-01-10",
+        "neighborhood_demo_group": "Old Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional hillside cottage example in the Old Bisbee demonstration area. 3 bedroom(s), 2 bathroom(s); $239,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.92871,
+          31.45005
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-006",
+        "display_name": "Sample Sale Listing 06",
+        "listing_type": "sale",
+        "availability_status": "pending",
+        "price_amount": 129000,
+        "price_period": "asking_price",
+        "price_display": "$129,000 asking price",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "small_single_family",
+        "floor_area_sqft": 890,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "street parking",
+        "features": [
+          "covered entry",
+          "historic character",
+          "small yard"
+        ],
+        "financing_options": "unknown",
+        "available_date": null,
+        "neighborhood_demo_group": "Old Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional small single family example in the Old Bisbee demonstration area. 2 bedroom(s), 1 bathroom(s); $129,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.88041,
+          31.40933
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-007",
+        "display_name": "Sample Rent Listing 07",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 1350,
+        "price_period": "month",
+        "price_display": "$1,350/month",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "property_type": "single_family_home",
+        "floor_area_sqft": 1540,
+        "furnishing": "Unfurnished",
+        "pets_allowed": true,
+        "parking": "driveway",
+        "features": [
+          "fenced yard",
+          "washer_dryer_hookup",
+          "covered patio"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-12",
+        "neighborhood_demo_group": "Warren",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional single family home example in the Warren demonstration area. 3 bedroom(s), 2 bathroom(s); $1,350/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.87711,
+          31.40993
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-008",
+        "display_name": "Sample Rent Listing 08",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 980,
+        "price_period": "month",
+        "price_display": "$980/month",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "duplex_unit",
+        "floor_area_sqft": 1010,
+        "furnishing": "Unfurnished",
+        "pets_allowed": true,
+        "parking": "carport",
+        "features": [
+          "private entrance",
+          "laundry",
+          "shade trees"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-18",
+        "neighborhood_demo_group": "Warren",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional duplex unit example in the Warren demonstration area. 2 bedroom(s), 1 bathroom(s); $980/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.87981,
+          31.41163
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-009",
+        "display_name": "Sample Rent Listing 09",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 720,
+        "price_period": "month",
+        "price_display": "$720/month",
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "property_type": "apartment",
+        "floor_area_sqft": 620,
+        "furnishing": "Unfurnished",
+        "pets_allowed": false,
+        "parking": "off_street",
+        "features": [
+          "ground_floor",
+          "onsite_laundry",
+          "near_transit"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-22",
+        "neighborhood_demo_group": "Warren",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional apartment example in the Warren demonstration area. 1 bedroom(s), 1 bathroom(s); $720/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.87661,
+          31.41243
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-010",
+        "display_name": "Sample Sale Listing 10",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 265000,
+        "price_period": "asking_price",
+        "price_display": "$265,000 asking price",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "property_type": "single_family_home",
+        "floor_area_sqft": 1880,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "garage",
+        "features": [
+          "workshop",
+          "fenced yard",
+          "updated electrical"
+        ],
+        "financing_options": "conventional_mortgage_possible",
+        "available_date": "2027-01-15",
+        "neighborhood_demo_group": "Warren",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional single family home example in the Warren demonstration area. 4 bedroom(s), 2 bathroom(s); $265,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-011",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.87601,
+          31.41073
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-011",
+        "display_name": "Sample Sale Listing 11",
+        "listing_type": "sale",
+        "availability_status": "coming_soon",
+        "price_amount": 212000,
+        "price_period": "asking_price",
+        "price_display": "$212,000 asking price",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "property_type": "brick_bungalow",
+        "floor_area_sqft": 1390,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "driveway",
+        "features": [
+          "covered patio",
+          "mature trees",
+          "storage shed"
+        ],
+        "financing_options": "cash_or_mortgage",
+        "available_date": "2027-02-01",
+        "neighborhood_demo_group": "Warren",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional brick bungalow example in the Warren demonstration area. 3 bedroom(s), 2 bathroom(s); $212,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.87871,
+          31.41283
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-012",
+        "display_name": "Sample Sale Listing 12",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 157000,
+        "price_period": "asking_price",
+        "price_display": "$157,000 asking price",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "small_single_family",
+        "floor_area_sqft": 990,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "carport",
+        "features": [
+          "single_level",
+          "shade trees",
+          "covered parking"
+        ],
+        "financing_options": "seller_financing_possible",
+        "available_date": "2026-12-28",
+        "neighborhood_demo_group": "Warren",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional small single family example in the Warren demonstration area. 2 bedroom(s), 1 bathroom(s); $157,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.89569,
+          31.42628
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-013",
+        "display_name": "Sample Rent Listing 13",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 1080,
+        "price_period": "month",
+        "price_display": "$1,080/month",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "duplex_unit",
+        "floor_area_sqft": 1120,
+        "furnishing": "Unfurnished",
+        "pets_allowed": true,
+        "parking": "driveway",
+        "features": [
+          "private patio",
+          "laundry closet",
+          "storage"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-14",
+        "neighborhood_demo_group": "Lowell",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional duplex unit example in the Lowell demonstration area. 2 bedroom(s), 1 bathroom(s); $1,080/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.89239,
+          31.42688
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-014",
+        "display_name": "Sample Rent Listing 14",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 1495,
+        "price_period": "month",
+        "price_display": "$1,495/month",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "property_type": "ranch_home",
+        "floor_area_sqft": 1680,
+        "furnishing": "Unfurnished",
+        "pets_allowed": true,
+        "parking": "garage",
+        "features": [
+          "accessible_entry",
+          "fenced yard",
+          "central cooling"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-20",
+        "neighborhood_demo_group": "Lowell",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional ranch home example in the Lowell demonstration area. 3 bedroom(s), 2 bathroom(s); $1,495/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.89509,
+          31.42858
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-015",
+        "display_name": "Sample Rent Listing 15",
+        "listing_type": "rent",
+        "availability_status": "pending",
+        "price_amount": 825,
+        "price_period": "month",
+        "price_display": "$825/month",
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "property_type": "guest_casita",
+        "floor_area_sqft": 670,
+        "furnishing": "Furnished",
+        "pets_allowed": false,
+        "parking": "off_street",
+        "features": [
+          "private entrance",
+          "shared garden",
+          "utilities_included"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": null,
+        "neighborhood_demo_group": "Lowell",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional guest casita example in the Lowell demonstration area. 1 bedroom(s), 1 bathroom(s); $825/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.89189,
+          31.42938
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-016",
+        "display_name": "Sample Sale Listing 16",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 198000,
+        "price_period": "asking_price",
+        "price_display": "$198,000 asking price",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "property_type": "midcentury_home",
+        "floor_area_sqft": 1450,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "carport",
+        "features": [
+          "single_level",
+          "large lot",
+          "covered patio"
+        ],
+        "financing_options": "conventional_mortgage_possible",
+        "available_date": "2027-01-08",
+        "neighborhood_demo_group": "Lowell",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional midcentury home example in the Lowell demonstration area. 3 bedroom(s), 2 bathroom(s); $198,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.89129,
+          31.42768
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-017",
+        "display_name": "Sample Sale Listing 17",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 118000,
+        "price_period": "asking_price",
+        "price_display": "$118,000 asking price",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "fixer_upper",
+        "floor_area_sqft": 930,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "street parking",
+        "features": [
+          "renovation_opportunity",
+          "storage",
+          "small yard"
+        ],
+        "financing_options": "cash_only",
+        "available_date": "2026-12-30",
+        "neighborhood_demo_group": "Lowell",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional fixer upper example in the Lowell demonstration area. 2 bedroom(s), 1 bathroom(s); $118,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.89399,
+          31.42978
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-018",
+        "display_name": "Sample Sale Listing 18",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 315000,
+        "price_period": "asking_price",
+        "price_display": "$315,000 asking price",
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "property_type": "ranch_home",
+        "floor_area_sqft": 2210,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "garage",
+        "features": [
+          "workshop",
+          "solar_panels",
+          "fenced yard"
+        ],
+        "financing_options": "cash_or_mortgage",
+        "available_date": "2027-01-20",
+        "neighborhood_demo_group": "Lowell",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional ranch home example in the Lowell demonstration area. 4 bedroom(s), 3 bathroom(s); $315,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.93383,
+          31.39644
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-019",
+        "display_name": "Sample Rent Listing 19",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 875,
+        "price_period": "month",
+        "price_display": "$875/month",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "manufactured_home",
+        "floor_area_sqft": 880,
+        "furnishing": "Unfurnished",
+        "pets_allowed": true,
+        "parking": "driveway",
+        "features": [
+          "covered porch",
+          "large lot",
+          "storage shed"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-16",
+        "neighborhood_demo_group": "South Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional manufactured home example in the South Bisbee demonstration area. 2 bedroom(s), 1 bathroom(s); $875/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.93053,
+          31.39704
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-020",
+        "display_name": "Sample Rent Listing 20",
+        "listing_type": "rent",
+        "availability_status": "coming_soon",
+        "price_amount": 1250,
+        "price_period": "month",
+        "price_display": "$1,250/month",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "property_type": "townhouse",
+        "floor_area_sqft": 1260,
+        "furnishing": "Unfurnished",
+        "pets_allowed": true,
+        "parking": "carport",
+        "features": [
+          "private patio",
+          "onsite_laundry",
+          "air_conditioning"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2027-01-12",
+        "neighborhood_demo_group": "South Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional townhouse example in the South Bisbee demonstration area. 2 bedroom(s), 2 bathroom(s); $1,250/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.93323,
+          31.39874
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-021",
+        "display_name": "Sample Rent Listing 21",
+        "listing_type": "rent",
+        "availability_status": "available",
+        "price_amount": 690,
+        "price_period": "month",
+        "price_display": "$690/month",
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "property_type": "apartment",
+        "floor_area_sqft": 580,
+        "furnishing": "Unfurnished",
+        "pets_allowed": false,
+        "parking": "off_street",
+        "features": [
+          "ground_floor",
+          "compact_layout",
+          "shared_laundry"
+        ],
+        "financing_options": "not_applicable",
+        "available_date": "2026-12-24",
+        "neighborhood_demo_group": "South Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional apartment example in the South Bisbee demonstration area. 1 bedroom(s), 1 bathroom(s); $690/month. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.93003,
+          31.39954
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-022",
+        "display_name": "Sample Sale Listing 22",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 142000,
+        "price_period": "asking_price",
+        "price_display": "$142,000 asking price",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "property_type": "manufactured_home",
+        "floor_area_sqft": 1320,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "driveway",
+        "features": [
+          "covered porch",
+          "large lot",
+          "storage shed"
+        ],
+        "financing_options": "seller_financing_possible",
+        "available_date": "2027-01-03",
+        "neighborhood_demo_group": "South Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional manufactured home example in the South Bisbee demonstration area. 3 bedroom(s), 2 bathroom(s); $142,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.92943,
+          31.39784
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-023",
+        "display_name": "Sample Sale Listing 23",
+        "listing_type": "sale",
+        "availability_status": "available",
+        "price_amount": 176000,
+        "price_period": "asking_price",
+        "price_display": "$176,000 asking price",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "property_type": "adobe_bungalow",
+        "floor_area_sqft": 1510,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "carport",
+        "features": [
+          "courtyard",
+          "single_level",
+          "shade trees"
+        ],
+        "financing_options": "conventional_mortgage_possible",
+        "available_date": "2027-01-18",
+        "neighborhood_demo_group": "South Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional adobe bungalow example in the South Bisbee demonstration area. 3 bedroom(s), 2 bathroom(s); $176,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BIS-SYN-024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.93213,
+          31.39994
+        ]
+      },
+      "properties": {
+        "listing_id": "BIS-SYN-024",
+        "display_name": "Sample Sale Listing 24",
+        "listing_type": "sale",
+        "availability_status": "pending",
+        "price_amount": 99000,
+        "price_period": "asking_price",
+        "price_display": "$99,000 asking price",
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "property_type": "small_single_family",
+        "floor_area_sqft": 820,
+        "furnishing": "Unfurnished",
+        "pets_allowed": null,
+        "parking": "street parking",
+        "features": [
+          "fixer_upper",
+          "covered entry",
+          "small yard"
+        ],
+        "financing_options": "unknown",
+        "available_date": null,
+        "neighborhood_demo_group": "South Bisbee",
+        "location_precision": "approximate neighborhood demonstration point; not a property address",
+        "is_synthetic": true,
+        "data_status": "fictional demonstration record; not for real-world housing decisions",
+        "description": "Fictional small single family example in the South Bisbee demonstration area. 2 bedroom(s), 1 bathroom(s); $99,000 asking price. Synthetic sample only; not an actual property or current listing."
+      }
+    }
+  ]
+}

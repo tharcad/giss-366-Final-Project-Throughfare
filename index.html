@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bisbee Community Housing Finder — Demo</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <p class="eyebrow">Web GIS project · working draft</p>
+      <h1>Bisbee Community Housing Finder</h1>
+      <p class="intro">Explore a sample of rental and for-sale listings across the Bisbee area.</p>
+    </div>
+    <p class="sample-warning"><strong>Fictional demo data.</strong> These points and listings do not represent real homes or current availability.</p>
+  </header>
+
+  <main>
+    <section class="map-heading" aria-label="Map information">
+      <div id="load-status" role="status" aria-live="polite">Loading the sample listings…</div>
+      <div class="legend" aria-label="Map legend">
+        <span><i class="legend-dot rent-dot" aria-hidden="true"></i> For rent</span>
+        <span><i class="legend-dot sale-dot" aria-hidden="true"></i> For sale</span>
+      </div>
+    </section>
+    <div id="map" aria-label="Map of fictional sample housing listings near Bisbee, Arizona"></div>
+    <p class="map-note">Locations are approximate neighborhood demonstration points, not property addresses. Basemap © OpenStreetMap contributors.</p>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

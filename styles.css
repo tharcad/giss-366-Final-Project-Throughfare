@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  --ink: #202b36;
+  --muted: #526170;
+  --paper: #f6f3ed;
+  --panel: #ffffff;
+  --border: #d8d2c7;
+  --rent: #246a8d;
+  --sale: #b34d3e;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+.page-header, main { width: min(1120px, calc(100% - 32px)); margin-inline: auto; }
+.page-header { display: flex; justify-content: space-between; gap: 24px; align-items: end; padding: 26px 0 18px; }
+.eyebrow { margin: 0 0 6px; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+h1 { margin: 0; font-size: clamp(1.55rem, 4vw, 2.25rem); line-height: 1.12; }
+.intro { margin: 9px 0 0; color: var(--muted); }
+.sample-warning { max-width: 365px; margin: 0; padding: 11px 13px; border: 1px solid #c98c44; border-radius: 8px; background: #fff6e8; color: #543c1e; line-height: 1.45; }
+.map-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 0 0 10px; }
+#load-status { color: var(--muted); font-size: .95rem; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; color: var(--muted); font-size: .9rem; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend-dot { width: 12px; height: 12px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #445; }
+.rent-dot { background: var(--rent); }
+.sale-dot { background: var(--sale); }
+#map { width: 100%; height: min(70vh, 680px); min-height: 420px; border: 1px solid var(--border); border-radius: 10px; background: #e6e9e9; box-shadow: 0 2px 12px #17212b16; }
+.map-note { margin: 9px 0 24px; color: var(--muted); font-size: .85rem; }
+.popup { min-width: 205px; line-height: 1.45; }
+.popup h2 { margin: 0 0 6px; font-size: 1rem; }
+.popup p { margin: 3px 0; }
+.popup .popup-price { color: #173c52; font-size: 1.05rem; font-weight: 700; }
+.popup .popup-notice { margin-top: 8px; padding-top: 6px; border-top: 1px solid #ddd; color: #6c4c1f; font-size: .78rem; }
+
+@media (max-width: 700px) {
+  .page-header { display: block; padding-top: 18px; }
+  .sample-warning { max-width: none; margin-top: 14px; }
+  .map-heading { align-items: flex-start; flex-direction: column; }
+  #map { height: 68vh; min-height: 360px; }
+}
